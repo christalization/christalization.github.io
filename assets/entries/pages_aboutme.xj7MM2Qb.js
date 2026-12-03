@@ -198,12 +198,12 @@ import{j as e,g as a,d as n,r as g,a as w,b as r,i as m,R as j,c as v,P as f,e a
 
 <script>
   (function() {
-    const carousel = document.getElementById('magazineCarousel');
-    if (!carousel) return;
+    const magazine-carousel = document.getElementById('magazineCarousel');
+    if (!magazine-carousel) return;
 
-    const slides = carousel.querySelectorAll('.magazine-carousel-inner img');
-    const prevBtn = carousel.querySelector('.prev');
-    const nextBtn = carousel.querySelector('.next');
+    const slides = magazine-carousel.querySelectorAll('.magazine-carousel-inner img');
+    const prevBtn = magazine-carousel.querySelector('.prev');
+    const nextBtn = magazine-carousel.querySelector('.next');
     let slideIndex = 0;
 
     function showSlide(newIndex) {
